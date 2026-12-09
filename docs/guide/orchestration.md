@@ -156,7 +156,7 @@ task_routing:
     preferred_model: dolphin-llama3
   reasoning:
     preferred_backend: ollama
-    preferred_model: deepseek-r1:32b
+    preferred_model: qwen3:32b
 ```
 
 ## UI Experience
